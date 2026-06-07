@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>만월고 학생 확인</title>
+
+<style>
+body{
+    text-align:center;
+    font-family:sans-serif;
+    margin-top:50px;
+}
+
+input{
+    margin:10px;
+    padding:10px;
+}
+
+button{
+    padding:10px 20px;
+    margin-top:15px;
+}
+</style>
+
+</head>
+<body>
+
+<h1>만월고 학생 확인</h1>
+
+<input type="text" id="studentId" placeholder="학번"><br>
+
+<input type="text" id="studentName" placeholder="이름"><br>
+
+<button onclick="checkStudent()">학생 확인하기</button>
+
+<div id="result"></div>
+
+<script>
+function checkStudent(){
+
+    document.getElementById("result").innerHTML = `
+        <h2>확인 되었습니다</h2>
+        <button onclick="location.href='https://m.blog.naver.com/ppottattooo/223686408165'">
+            사진 전송
+        </button>
+    `;
+}
+</script>
+
+</body>
+</html>
